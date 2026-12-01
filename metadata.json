@@ -1,0 +1,8 @@
+{
+  "name": "RaithaConnect",
+  "description": "Smart farmer-to-consumer agricultural marketplace connecting Karnataka farmers directly with consumers for transparent pricing, fresh produce ordering, and live order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
